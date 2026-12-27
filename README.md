@@ -1,43 +1,25 @@
-# Talleres Mañes - Sitio Web Oficial
+# Talleres Mañes - Sitio Web
 
- Página web moderna para Talleres Mañes con diseño espectacular y efectos interactivos.
+Web corporativa de Talleres Mañes (Borriana, Castellón). Una sola página con navegación por secciones, diseño sobrio y adaptable a móvil.
 
-##  Características
+## Secciones
 
-- **Efecto Linterna Interactivo**: Revela la imagen al pasar el ratón con bordes difuminados
-- **Diseño Glassmorphism**: Navegación y elementos con efecto de cristal esmerilado
-- **Iconos SVG Personalizados**: Con efecto neón en color cian (#00d4ff)
-- **Totalmente Responsive**: Adaptado para móviles, tablets y desktop
-- **Animaciones Suaves**: Transiciones y efectos visuales fluidos
+Inicio · Servicios · Nosotros · Opiniones · Preguntas frecuentes · Contacto (formulario de cita por WhatsApp) · Ubicación
 
-##  Tecnologías
+## Tecnologías
 
-- HTML5
-- CSS3 (Glassmorphism, Backdrop Filters, Animations)
-- JavaScript (Vanilla JS)
-- SVG (Iconos personalizados)
+HTML5, CSS3 y JavaScript sin dependencias. Tipografías Montserrat y Source Sans 3 (Google Fonts).
 
+## Desarrollo local
 
-##  Demo en Vivo
+```
+python -m http.server 8000
+```
 
-[Ver Demo](https://pausiar.github.io/talleres-manes-web/)
+Demo: https://pausiar.github.io/talleres-manes-web/
 
-## 🐛 Issues y Tareas Pendientes
+## Tareas pendientes
 
-Para crear los issues identificados en `tareas.txt`, consulta la [Guía de Issues](ISSUES_README.md).
+Ver [tareas.txt](tareas.txt) y la [Guía de Issues](ISSUES_README.md).
 
-**Quick start**: Ejecuta `./create-issues.sh` para crear automáticamente todos los issues en GitHub.
-
-##  Secciones
-
-- **Inicio**: Hero con efecto linterna interactivo
-- **Servicios**: Mecánica, ITV, Neumáticos, Sistema Eléctrico, Frenos, Aceite
-- **Información**: Datos del taller
-- **Contacto**: Formulario y datos de contacto
-- **Localización**: Mapa y dirección
-
-
-##  Créditos
-
-Diseñado y desarrollado para Talleres Mañes
-© 2025 Talleres Mañes - Todos los derechos reservados
+© 2025 Talleres Mañes

@@ -3,631 +3,406 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Talleres Mañes - Mecánica de Precisión</title>
+    <title>Talleres Mañes · Taller multimarca en Borriana</title>
+    <meta name="description" content="Talleres Mañes: reparación multimarca de automóviles en Borriana (Castellón). Mecánica, Pre-ITV, neumáticos, frenos, sistema eléctrico y cambio de aceite.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <!-- Loading Screen -->
-    <div id="loading-screen" class="loading-screen">
-        <div class="loading-background"></div>
-        <div class="loading-content">
-            <h1 class="shiny-text">CARGANDO</h1>
-            <div class="loading-dots">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </div>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
 
-    <!-- Logo -->
-    <div class="logo-container">
-        <img src="img/logo.png" alt="Talleres Mañes Logo" class="main-logo">
-    </div>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <a href="#hero" class="nav-link active">Inicio</a>
-        <a href="#servicios" class="nav-link">Servicios</a>
-        <a href="#informacion" class="nav-link">Información</a>
-        <a href="#resenas" class="nav-link">Reseñas</a>
-        <a href="#faq" class="nav-link">FAQ</a>
-        <a href="#contacto" class="nav-link">Contacto</a>
-        <a href="#localizacion" class="nav-link">Localización</a>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero active" id="hero">
-        <!-- Animated Background Elements -->
-        <div class="bg-elements">
-            <div class="bg-element" style="top: 20%; left: 10%; animation-delay: 0s;"></div>
-            <div class="bg-element" style="top: 40%; left: 80%; animation-delay: 2s;"></div>
-            <div class="bg-element" style="top: 60%; left: 30%; animation-delay: 4s;"></div>
-            <div class="bg-element" style="top: 80%; left: 70%; animation-delay: 6s;"></div>
-            <div class="bg-element" style="top: 30%; left: 50%; animation-delay: 8s;"></div>
-        </div>
-
-        <!-- Base Image with Blur -->
-        <div class="hero-base"></div>
-
-        <!-- Revealed Image -->
-        <div class="hero-reveal" id="heroReveal"></div>
-
-        <!-- Spotlight Effect -->
-        <div class="spotlight" id="spotlight"></div>
-
-        <!-- Content -->
-        <div class="hero-content">
-            <h1 class="logo">Talleres Mañes</h1>
-            <p class="tagline">Mecánica de <span>Precisión</span> y <span>Confianza</span></p>
-            <button class="cta-button">
-                <span>Descubre Más</span>
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Talleres Mañes, inicio">
+                <img src="img/logo.png" alt="Talleres Mañes · CGA Car Service">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+                <span></span><span></span><span></span>
             </button>
+            <nav class="main-nav" id="mainNav" aria-label="Principal">
+                <a href="#servicios">Servicios</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#opiniones">Opiniones</a>
+                <a href="#faq">Preguntas</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#ubicacion">Ubicación</a>
+                <a href="tel:+34964591212" class="nav-phone">964 59 12 12</a>
+            </nav>
         </div>
+    </header>
 
-        <!-- Features -->
-    </section>
-
-    <!-- Services Section -->
-    <section class="services" id="servicios">
-        <h2 class="section-title">Nuestros Servicios</h2>
-        <p class="section-subtitle">Soluciones completas para tu vehículo</p>
-        
-        <div class="services-grid">
-            <!-- Mecánica General -->
-            <div class="service-card">
-                <div class="service-image">
-                    <img src="img/svg/mecanica.svg" alt="Mecánica General">
-                    <div class="service-badge">Premium</div>
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Taller multimarca · Borriana</p>
+                    <h1>Mecánica de precisión <br>y confianza</h1>
+                    <p class="lead">Más de 20 años reparando y manteniendo vehículos de todas las marcas, con trato cercano, presupuestos claros y garantía en cada trabajo.</p>
+                    <div class="hero-actions">
+                        <a href="#contacto" class="btn btn-primary">Solicitar cita</a>
+                        <a href="tel:+34964591212" class="btn btn-outline">Llamar al 964 59 12 12</a>
+                    </div>
                 </div>
-                <h3 class="service-title">Mecánica General</h3>
-                <p class="service-description">Reparación y mantenimiento completo de todos los sistemas mecánicos de tu vehículo.</p>
-                <ul class="service-features">
-                    <li>Motor y transmisión</li>
-                    <li>Suspensión</li>
-                    <li>Diagnóstico avanzado</li>
-                </ul>
-                <div class="service-price">Desde 49,99€</div>
+
+                <figure class="hero-visual" id="heroVisual">
+                    <img class="hero-art" src="img/tallers-manes-mod.png" alt="Ilustración de la fachada de Talleres Mañes">
+                    <img class="hero-photo" src="img/talleres-manes-entrada.png" alt="Fachada real de Talleres Mañes en Borriana">
+                    <figcaption>Pasa el cursor para ver el taller real</figcaption>
+                </figure>
             </div>
 
-            <!-- ITV -->
-            <div class="service-card">
-                <div class="service-image">
-                    <img src="img/svg/itv.svg" alt="Pre-ITV">
-                    <div class="service-badge free">Gratis</div>
-                </div>
-                <h3 class="service-title">Pre-ITV</h3>
-                <p class="service-description">Revisión previa gratuita para garantizar que tu vehículo pase la ITV a la primera.</p>
-                <ul class="service-features">
-                    <li>Revisión completa</li>
-                    <li>Informe detallado</li>
-                    <li>Corrección de fallos</li>
-                </ul>
-                <div class="service-price">0,00€</div>
+            <div class="container">
+                <dl class="quick-facts">
+                    <div><dt>Horario</dt><dd>L–V 8:00–19:00 · Sáb 9:00–14:00</dd></div>
+                    <div><dt>Teléfono</dt><dd><a href="tel:+34964591212">+34 964 59 12 12</a></dd></div>
+                    <div><dt>Dirección</dt><dd>Av. Juan Bautista Sanmartín, 54-56, Borriana</dd></div>
+                </dl>
             </div>
+        </section>
 
-            <!-- Neumáticos -->
-            <div class="service-card">
-                <div class="service-image">
-                    <img src="img/svg/neumaticos.svg" alt="Neumáticos">
-                </div>
-                <h3 class="service-title">Neumáticos</h3>
-                <p class="service-description">Venta, montaje y equilibrado de neumáticos de las mejores marcas del mercado.</p>
-                <ul class="service-features">
-                    <li>Montaje profesional</li>
-                    <li>Equilibrado</li>
-                    <li>Alineación</li>
-                </ul>
-                <div class="service-price">Desde 39,99€</div>
-            </div>
+        <!-- Servicios -->
+        <section class="section" id="servicios">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">Servicios</p>
+                    <h2>Soluciones completas para su vehículo</h2>
+                    <p>Del mantenimiento periódico a la reparación más compleja. Solicite presupuesto sin compromiso.</p>
+                </header>
 
-            <!-- Sistema Eléctrico -->
-            <div class="service-card">
-                <div class="service-image">
-                    <img src="img/svg/electrico.svg" alt="Sistema Eléctrico">
-                </div>
-                <h3 class="service-title">Sistema Eléctrico</h3>
-                <p class="service-description">Diagnóstico y reparación de todo el sistema eléctrico y electrónico del vehículo.</p>
-                <ul class="service-features">
-                    <li>Diagnóstico electrónico</li>
-                    <li>Baterías</li>
-                    <li>Alternadores</li>
-                </ul>
-                <div class="service-price">Desde 29,99€</div>
-            </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        <h3>Mecánica general</h3>
+                        <p>Reparación y mantenimiento de todos los sistemas mecánicos del vehículo.</p>
+                        <ul>
+                            <li>Motor y transmisión</li>
+                            <li>Suspensión</li>
+                            <li>Diagnóstico avanzado</li>
+                        </ul>
+                    </article>
 
-            <!-- Frenos -->
-            <div class="service-card">
-                <div class="service-image">
-                    <img src="img/svg/frenos.svg" alt="Frenos">
-                </div>
-                <h3 class="service-title">Sistema de Frenos</h3>
-                <p class="service-description">Revisión y sustitución de pastillas, discos y sistema de frenado completo.</p>
-                <ul class="service-features">
-                    <li>Pastillas y discos</li>
-                    <li>Líquido de frenos</li>
-                    <li>ABS</li>
-                </ul>
-                <div class="service-price">Desde 59,99€</div>
-            </div>
+                    <article class="service-card">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>
+                        <h3>Pre-ITV</h3>
+                        <p>Revisión previa para que su vehículo pase la ITV a la primera.</p>
+                        <ul>
+                            <li>Revisión completa</li>
+                            <li>Informe detallado</li>
+                            <li>Corrección de fallos</li>
+                        </ul>
+                    </article>
 
-            <!-- Cambio de Aceite -->
-            <div class="service-card">
-                <div class="service-image">
-                    <img src="img/svg/aceite.svg" alt="Cambio de Aceite">
-                </div>
-                <h3 class="service-title">Cambio de Aceite</h3>
-                <p class="service-description">Cambio de aceite y filtros con aceites de máxima calidad para tu motor.</p>
-                <ul class="service-features">
-                    <li>Aceites premium</li>
-                    <li>Filtros originales</li>
-                    <li>Revisión gratuita</li>
-                </ul>
-                <div class="service-price">Desde 44,99€</div>
-            </div>
-        </div>
-    </section>
+                    <article class="service-card">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><path d="M12 2v7M12 15v7M2 12h7M15 12h7"/></svg>
+                        <h3>Neumáticos</h3>
+                        <p>Venta, montaje y equilibrado de neumáticos de las principales marcas.</p>
+                        <ul>
+                            <li>Montaje profesional</li>
+                            <li>Equilibrado</li>
+                            <li>Alineación</li>
+                        </ul>
+                    </article>
 
-    <!-- Information Section -->
-    <section class="information" id="informacion">
-        <div class="container">
-            <h2 class="section-title">Información</h2>
-            <p class="section-subtitle">Conoce más sobre nosotros</p>
-            
-            <div class="info-content">
-                <div class="info-card">
-                    <div class="info-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10"/>
-                            <polyline points="12 6 12 12 16 14"/>
-                        </svg>
-                    </div>
-                    <h3>Horario</h3>
-                    <p>Lunes a Viernes: 8:00 - 19:00</p>
-                    <p>Sábados: 9:00 - 14:00</p>
-                    <p>Domingos: Cerrado</p>
-                </div>
-                
-                <div class="info-card">
-                    <div class="info-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-                        </svg>
-                    </div>
-                    <h3>Experiencia</h3>
-                    <p>Más de 20 años</p>
-                    <p>en el sector</p>
-                    <p>automotriz</p>
-                </div>
-                
-                <div class="info-card">
-                    <div class="info-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="20 6 9 17 4 12"/>
-                        </svg>
-                    </div>
-                    <h3>Garantía</h3>
-                    <p>Todos nuestros trabajos</p>
-                    <p>incluyen garantía</p>
-                    <p>de calidad</p>
+                    <article class="service-card">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        <h3>Sistema eléctrico</h3>
+                        <p>Diagnóstico y reparación del sistema eléctrico y electrónico.</p>
+                        <ul>
+                            <li>Diagnóstico electrónico</li>
+                            <li>Baterías</li>
+                            <li>Alternadores</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/><path d="M12 6a6 6 0 0 1 6 6M12 18a6 6 0 0 1-6-6"/></svg>
+                        <h3>Frenos y ABS</h3>
+                        <p>Revisión y sustitución de pastillas, discos y del sistema de frenado.</p>
+                        <ul>
+                            <li>Pastillas y discos</li>
+                            <li>Líquido de frenos</li>
+                            <li>ABS</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7s7 7.3 7 12.3a7 7 0 0 1-14 0c0-5 7-12.3 7-12.3z"/></svg>
+                        <h3>Cambio de aceite</h3>
+                        <p>Cambio de aceite y filtros con productos de calidad para su motor.</p>
+                        <ul>
+                            <li>Aceites de calidad</li>
+                            <li>Filtros</li>
+                            <li>Revisión de niveles</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Reviews Section -->
-    <section class="reviews" id="resenas">
-        <div class="container">
-            <h2 class="section-title">Opiniones de Nuestros Clientes</h2>
-            <p class="section-subtitle">Lo que dicen sobre nosotros</p>
-            
-            <div class="reviews-grid">
-                <div class="review-card">
-                    <div class="review-stars">★★★★★</div>
-                    <p class="review-text">"Grandes profesionales!! Trato familiar y económico!!! Sin duda volveremos"</p>
-                    <div class="review-author">
-                        <div class="author-initial">C</div>
-                        <div>
-                            <h4>Cristina Rochera Fores</h4>
-                            <span>Hace 3 meses</span>
-                        </div>
-                    </div>
-                </div>
+        <!-- Nosotros -->
+        <section class="section section-alt" id="nosotros">
+            <div class="container about-grid">
+                <div class="about-copy">
+                    <p class="eyebrow">Nosotros</p>
+                    <h2>Un taller de confianza en Borriana</h2>
+                    <p>Talleres Mañes es un taller de reparación multimarca integrado en la red CGA Car Service. Nuestro equipo combina la experiencia de más de dos décadas con equipos de diagnóstico actuales para atender a cada cliente con rigor y cercanía.</p>
 
-                <div class="review-card">
-                    <div class="review-stars">★★★★★</div>
-                    <p class="review-text">"Es mi taller de confianza. No te cobran más de la cuenta, te dejan el coche perfecto y rápido. Tanto Efrén, Enrique y M. José"</p>
-                    <div class="review-author">
-                        <div class="author-initial">C</div>
-                        <div>
-                            <h4>Carmen Moreno</h4>
-                            <span>Hace 2 años</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="review-card">
-                    <div class="review-stars">★★★★★</div>
-                    <p class="review-text">"buena gente"</p>
-                    <div class="review-author">
-                        <div class="author-initial">C</div>
-                        <div>
-                            <h4>carlos masia</h4>
-                            <span>Hace 5 años</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="review-card">
-                    <div class="review-stars">★★★★★</div>
-                    <p class="review-text">"Aspectos positivos: Profesionalidad"</p>
-                    <div class="review-author">
-                        <div class="author-initial">T</div>
-                        <div>
-                            <h4>Taller Autowerk</h4>
-                            <span>Hace 3 años</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="review-card">
-                    <div class="review-stars">★★★★★</div>
-                    <p class="review-text">"Bien Trato Familiar"</p>
-                    <div class="review-author">
-                        <div class="author-initial">L</div>
-                        <div>
-                            <h4>Lucías Enache</h4>
-                            <span>Hace 7 años</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="review-card">
-                    <div class="review-stars">★★★★★</div>
-                    <p class="review-text">"Rápidos y serios. Muy bien"</p>
-                    <div class="review-author">
-                        <div class="author-initial">J</div>
-                        <div>
-                            <h4>Juanjo Fuentes "TxokoPirata"</h4>
-                            <span>Hace 4 años</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="google-rating">
-                <div class="rating-score">
-                    <span class="score">3.9</span>
-                    <div>
-                        <div class="rating-stars">★★★★☆</div>
-                        <p>Basado en 28 reseñas de Google</p>
-                    </div>
-                </div>
-                <a href="https://www.google.com/maps/place/Tallers+Ma%C3%B1es+S.L./@39.8894227,-0.0780712,17z/data=!4m8!3m7!1s0xd60040624b11db9:0xcb0693203d725548!8m2!3d39.8894227!4d-0.0780712!9m1!1b1!16s%2Fg%2F1hg4_yh_0" target="_blank" class="google-link">
-                    Ver todas las reseñas en Google →
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section class="faq" id="faq">
-        <div class="container">
-            <h2 class="section-title">Preguntas Frecuentes</h2>
-            <p class="section-subtitle">Resolvemos tus dudas</p>
-            
-            <div class="faq-container">
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>¿Necesito cita previa?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Recomendamos pedir cita previa para garantizar una atención rápida, aunque también atendemos sin cita según disponibilidad. Puedes llamarnos al 964 59 12 12 o enviarnos un mensaje por WhatsApp.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>¿Cuánto tiempo tarda una revisión completa?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Una revisión completa generalmente tarda entre 1-2 horas, dependiendo del estado del vehículo y los servicios adicionales que se requieran.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>¿Ofrecen garantía en las reparaciones?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Sí, todos nuestros trabajos incluyen garantía de calidad. El tiempo de garantía varía según el tipo de reparación o pieza instalada.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>¿Trabajáis con todas las marcas de vehículos?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Sí, trabajamos con todas las marcas de vehículos. Contamos con equipos de diagnóstico universales y más de 20 años de experiencia.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>¿Qué métodos de pago aceptan?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Aceptamos efectivo, tarjeta de crédito/débito y transferencia bancaria. También ofrecemos facilidades de pago para reparaciones mayores.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>¿Puedo esperar mientras reparan mi coche?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Sí, tenemos una zona de espera cómoda con café y WiFi gratuito. Para reparaciones que tarden más tiempo, también ofrecemos servicio de recogida y entrega.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contacto">
-        <div class="container">
-            <h2 class="section-title">Contacto</h2>
-            <p class="section-subtitle">Estamos aquí para ayudarte</p>
-            
-            <div class="contact-wrapper">
-                <div class="contact-info-section">
-                    <div class="contact-content">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="#00d4ff">
-                                    <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3>Teléfono</h3>
-                                <p><a href="tel:+34964591212">+34 964 59 12 12</a></p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
-                                    <line x1="12" y1="18" x2="12.01" y2="18"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3>WhatsApp</h3>
-                                <p><a href="https://wa.me/34964591212" target="_blank">Enviar mensaje</a></p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                                    <polyline points="22,6 12,13 2,6"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3>Email</h3>
-                                <p><a href="mailto:talleresmanes@gmail.com">talleresmanes@gmail.com</a></p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                                    <circle cx="12" cy="10" r="3"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3>Dirección</h3>
-                                <p>Av. Juan Bautista Sanmartín, 54-56</p>
-                                <p>12530 Borriana, Castellón</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="booking-form-section">
-                    <h3>Solicita tu Cita</h3>
-                    <form class="booking-form" id="bookingForm">
-                        <div class="form-group">
-                            <label for="name">Nombre completo</label>
-                            <input type="text" id="name" name="name" required placeholder="Tu nombre">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="phone">Teléfono</label>
-                            <input type="tel" id="phone" name="phone" required placeholder="+34 600 000 000">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="service">Servicio</label>
-                            <select id="service" name="service" required>
-                                <option value="">Selecciona un servicio</option>
-                                <option value="mecanica">Mecánica General</option>
-                                <option value="itv">Pre-ITV</option>
-                                <option value="neumaticos">Neumáticos</option>
-                                <option value="electrico">Sistema Eléctrico</option>
-                                <option value="frenos">Sistema de Frenos</option>
-                                <option value="aceite">Cambio de Aceite</option>
-                                <option value="otro">Otro</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="date">Fecha preferida</label>
-                            <input type="date" id="date" name="date" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">Mensaje (opcional)</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Cuéntanos qué necesitas..."></textarea>
-                        </div>
-                        
-                        <button type="submit" class="submit-button">
-                            <span>Enviar Solicitud</span>
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Location Section -->
-    <section class="location" id="localizacion">
-        <div class="container">
-            <h2 class="section-title">Localización</h2>
-            <p class="section-subtitle">Visítanos en nuestro taller</p>
-            
-            <div class="location-content">
-                <div class="map-placeholder">
-                    <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13415.0!2d-0.0821362!3d39.8925995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd60040624b11db9%3A0xcb0693203d725548!2sTallers%20Ma%C3%B1es%20S.L.!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses"
-                        width="100%" 
-                        height="450" 
-                        style="border:0; border-radius: 20px;" 
-                        allowfullscreen="" 
-                        loading="lazy">
-                    </iframe>
-                </div>
-                
-                <div class="location-info">
-                    <h3>¿Cómo llegar?</h3>
-                    <p>Estamos ubicados en una zona de fácil acceso con amplio parking disponible para nuestros clientes.</p>
-                    <ul>
+                    <ul class="pillars">
                         <li>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="rgba(255,255,255,0.8)">
-                                <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
-                            </svg>
-                            Parking gratuito
+                            <strong>+20 años</strong>
+                            <span>de experiencia en el sector del automóvil</span>
                         </li>
                         <li>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="rgba(255,255,255,0.8)">
-                                <path d="M4 16c0 .88.39 1.67 1 2.22V20c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h8v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1.78c.61-.55 1-1.34 1-2.22V6c0-3.5-3.58-4-8-4s-8 .5-8 4v10zm3.5 1c-.83 0-1.5-.67-1.5-1.5S6.67 14 7.5 14s1.5.67 1.5 1.5S8.33 17 7.5 17zm9 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm1.5-6H6V6h12v5z"/>
-                            </svg>
-                            Transporte público cercano
+                            <strong>Garantía</strong>
+                            <span>de calidad en todos nuestros trabajos</span>
                         </li>
                         <li>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="rgba(255,255,255,0.8)">
-                                <circle cx="12" cy="4" r="2"/>
-                                <path d="M19 13v-2c0-1.1-.9-2-2-2h-3l-2-3H8c-1.1 0-2 .9-2 2v5H4v5h2v3h2v-3h8v3h2v-3h2v-5h-1zm-7 3H8v-4h4v4z"/>
-                            </svg>
-                            Acceso adaptado
+                            <strong>Multimarca</strong>
+                            <span>atendemos vehículos de todas las marcas</span>
                         </li>
                     </ul>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Talleres Mañes</h4>
-                    <p>Mecánica de Precisión y Confianza</p>
-                    <p>Más de 20 años de experiencia</p>
+                <aside class="hours-card" aria-labelledby="hoursTitle">
+                    <h3 id="hoursTitle">Horario de atención</h3>
+                    <table>
+                        <tr><th scope="row">Lunes a viernes</th><td>8:00 – 19:00</td></tr>
+                        <tr><th scope="row">Sábados</th><td>9:00 – 14:00</td></tr>
+                        <tr><th scope="row">Domingos</th><td>Cerrado</td></tr>
+                    </table>
+                    <a href="#contacto" class="btn btn-primary btn-block">Solicitar cita</a>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Opiniones -->
+        <section class="section" id="opiniones">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">Opiniones</p>
+                    <h2>Lo que dicen nuestros clientes</h2>
+                </header>
+
+                <div class="reviews-grid">
+                    <blockquote class="review-card">
+                        <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                        <p>“Grandes profesionales!! Trato familiar y económico!!! Sin duda volveremos”</p>
+                        <footer><strong>Cristina Rochera Fores</strong><span>Hace 3 meses</span></footer>
+                    </blockquote>
+                    <blockquote class="review-card">
+                        <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                        <p>“Es mi taller de confianza. No te cobran más de la cuenta, te dejan el coche perfecto y rápido. Tanto Efrén, Enrique y M. José”</p>
+                        <footer><strong>Carmen Moreno</strong><span>Hace 2 años</span></footer>
+                    </blockquote>
+                    <blockquote class="review-card">
+                        <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                        <p>“Rápidos y serios. Muy bien”</p>
+                        <footer><strong>Juanjo Fuentes “TxokoPirata”</strong><span>Hace 4 años</span></footer>
+                    </blockquote>
+                    <blockquote class="review-card">
+                        <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                        <p>“Bien. Trato familiar”</p>
+                        <footer><strong>Lucías Enache</strong><span>Hace 7 años</span></footer>
+                    </blockquote>
+                    <blockquote class="review-card">
+                        <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                        <p>“Aspectos positivos: Profesionalidad”</p>
+                        <footer><strong>Taller Autowerk</strong><span>Hace 3 años</span></footer>
+                    </blockquote>
+                    <blockquote class="review-card">
+                        <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                        <p>“Buena gente”</p>
+                        <footer><strong>Carlos Masia</strong><span>Hace 5 años</span></footer>
+                    </blockquote>
                 </div>
-                
-                <div class="footer-section">
-                    <h4>Contacto</h4>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="rgba(255,255,255,0.6)">
-                            <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
-                        </svg>
-                        +34 964 59 12 12
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                            <polyline points="22,6 12,13 2,6"/>
-                        </svg>
-                        talleresmanes@gmail.com
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                            <circle cx="12" cy="10" r="3"/>
-                        </svg>
-                        Av. Juan Bautista Sanmartín, 54-56
-                    </p>
+
+                <div class="rating-bar">
+                    <div class="score">3,9</div>
+                    <div>
+                        <div class="stars" aria-label="3,9 de 5">★★★★☆</div>
+                        <p>Valoración media basada en 28 reseñas de Google</p>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Tallers+Ma%C3%B1es+S.L./@39.8894227,-0.0780712,17z/data=!4m8!3m7!1s0xd60040624b11db9:0xcb0693203d725548!8m2!3d39.8894227!4d-0.0780712!9m1!1b1!16s%2Fg%2F1hg4_yh_0" target="_blank" rel="noopener" class="btn btn-outline">Ver reseñas en Google</a>
                 </div>
-                
-                <div class="footer-section">
-                    <h4>Horario</h4>
-                    <p>Lunes - Viernes: 8:00 - 19:00</p>
-                    <p>Sábados: 9:00 - 14:00</p>
-                    <p>Domingos: Cerrado</p>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section section-alt" id="faq">
+            <div class="container narrow">
+                <header class="section-head">
+                    <p class="eyebrow">Preguntas frecuentes</p>
+                    <h2>Resolvemos sus dudas</h2>
+                </header>
+
+                <div class="faq-list">
+                    <details name="faq">
+                        <summary>¿Necesito cita previa?</summary>
+                        <p>Recomendamos pedir cita previa para garantizar una atención rápida, aunque también atendemos sin cita según disponibilidad. Puede llamarnos al 964 59 12 12 o escribirnos por WhatsApp.</p>
+                    </details>
+                    <details name="faq">
+                        <summary>¿Cuánto tiempo tarda una revisión completa?</summary>
+                        <p>Una revisión completa suele tardar entre 1 y 2 horas, según el estado del vehículo y los servicios adicionales que se requieran.</p>
+                    </details>
+                    <details name="faq">
+                        <summary>¿Ofrecen garantía en las reparaciones?</summary>
+                        <p>Sí, todos nuestros trabajos incluyen garantía de calidad. El plazo varía según el tipo de reparación o pieza instalada.</p>
+                    </details>
+                    <details name="faq">
+                        <summary>¿Trabajan con todas las marcas de vehículos?</summary>
+                        <p>Sí, somos un taller multimarca. Contamos con equipos de diagnóstico universales y más de 20 años de experiencia.</p>
+                    </details>
+                    <details name="faq">
+                        <summary>¿Qué métodos de pago aceptan?</summary>
+                        <p>Aceptamos efectivo, tarjeta de crédito/débito y transferencia bancaria. También ofrecemos facilidades de pago para reparaciones mayores.</p>
+                    </details>
+                    <details name="faq">
+                        <summary>¿Puedo esperar mientras reparan mi coche?</summary>
+                        <p>Sí, disponemos de zona de espera. Para reparaciones que requieran más tiempo, consúltenos por el servicio de recogida y entrega.</p>
+                    </details>
                 </div>
-                
-                <div class="footer-section">
-                    <h4>Síguenos</h4>
-                    <div class="social-links">
-                        <a href="https://www.google.com/maps/place/Tallers+Ma%C3%B1es+S.L./@39.8894227,-0.0780712,17z/" target="_blank" class="social-link" title="Google Maps">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 0C7.31 0 3.5 3.81 3.5 8.5C3.5 14.88 12 24 12 24S20.5 14.88 20.5 8.5C20.5 3.81 16.69 0 12 0ZM12 11.5C10.07 11.5 8.5 9.93 8.5 8C8.5 6.07 10.07 4.5 12 4.5C13.93 4.5 15.5 6.07 15.5 8C15.5 9.93 13.93 11.5 12 11.5Z"/>
-                            </svg>
-                        </a>
-                        <a href="https://wa.me/34964591212" target="_blank" class="social-link" title="WhatsApp">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-                            </svg>
-                        </a>
-                        <a href="tel:+34964591212" class="social-link" title="Llamar">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
-                            </svg>
-                        </a>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section class="section" id="contacto">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">Contacto</p>
+                    <h2>Estamos a su disposición</h2>
+                </header>
+
+                <div class="contact-grid">
+                    <ul class="contact-list">
+                        <li>
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+                            <div><h3>Teléfono</h3><p><a href="tel:+34964591212">+34 964 59 12 12</a></p></div>
+                        </li>
+                        <li>
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l1.9-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+                            <div><h3>WhatsApp</h3><p><a href="https://wa.me/34964591212" target="_blank" rel="noopener">Enviar mensaje</a></p></div>
+                        </li>
+                        <li>
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+                            <div><h3>Email</h3><p><a href="mailto:talleresmanes@gmail.com">talleresmanes@gmail.com</a></p></div>
+                        </li>
+                        <li>
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <div><h3>Dirección</h3><p>Av. Juan Bautista Sanmartín, 54-56<br>12530 Borriana, Castellón</p></div>
+                        </li>
+                    </ul>
+
+                    <form class="booking-form" id="bookingForm">
+                        <h3>Solicitar cita</h3>
+                        <p class="form-note">Al enviar, se abrirá WhatsApp con los datos de su solicitud.</p>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nombre completo</label>
+                                <input type="text" id="name" name="name" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono</label>
+                                <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="600 000 000">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required autocomplete="email">
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Fecha preferida</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Servicio</label>
+                            <select id="service" name="service" required>
+                                <option value="">Seleccione un servicio</option>
+                                <option value="Mecánica general">Mecánica general</option>
+                                <option value="Pre-ITV">Pre-ITV</option>
+                                <option value="Neumáticos">Neumáticos</option>
+                                <option value="Sistema eléctrico">Sistema eléctrico</option>
+                                <option value="Frenos y ABS">Frenos y ABS</option>
+                                <option value="Cambio de aceite">Cambio de aceite</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje (opcional)</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ubicación -->
+        <section class="section section-alt" id="ubicacion">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">Ubicación</p>
+                    <h2>Visítenos en nuestro taller</h2>
+                </header>
+
+                <div class="location-grid">
+                    <div class="map">
+                        <iframe title="Mapa de Talleres Mañes"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13415.0!2d-0.0821362!3d39.8925995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd60040624b11db9%3A0xcb0693203d725548!2sTallers%20Ma%C3%B1es%20S.L.!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses"
+                            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="location-info">
+                        <h3>¿Cómo llegar?</h3>
+                        <p>Estamos en una zona de fácil acceso, con aparcamiento disponible para nuestros clientes.</p>
+                        <ul>
+                            <li>Aparcamiento gratuito</li>
+                            <li>Transporte público cercano</li>
+                            <li>Acceso adaptado</li>
+                        </ul>
+                        <a class="btn btn-outline" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Tallers+Ma%C3%B1es+S.L./@39.8894227,-0.0780712,17z/">Abrir en Google Maps</a>
                     </div>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Talleres Mañes - Todos los derechos reservados</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>Talleres Mañes</h4>
+                <p>Reparación multimarca del automóvil.<br>Más de 20 años de experiencia.</p>
             </div>
+            <div>
+                <h4>Contacto</h4>
+                <p><a href="tel:+34964591212">+34 964 59 12 12</a></p>
+                <p><a href="mailto:talleresmanes@gmail.com">talleresmanes@gmail.com</a></p>
+                <p>Av. Juan Bautista Sanmartín, 54-56<br>12530 Borriana, Castellón</p>
+            </div>
+            <div>
+                <h4>Horario</h4>
+                <p>Lunes a viernes: 8:00 – 19:00</p>
+                <p>Sábados: 9:00 – 14:00</p>
+                <p>Domingos: cerrado</p>
+            </div>
+            <div>
+                <h4>Enlaces</h4>
+                <p><a href="#servicios">Servicios</a></p>
+                <p><a href="#contacto">Solicitar cita</a></p>
+                <p><a href="https://wa.me/34964591212" target="_blank" rel="noopener">WhatsApp</a></p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2025 Talleres Mañes. Todos los derechos reservados.</p>
         </div>
     </footer>
 
-    <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/34964591212?text=Hola,%20me%20gustaría%20solicitar%20información" 
-       class="whatsapp-float" 
-       target="_blank"
-       title="Contáctanos por WhatsApp">
-        <svg width="32" height="32" viewBox="0 0 32 32" fill="white">
-            <path d="M27.281 4.65C24.318 1.688 20.373 0 16.159 0 7.328 0 .145 7.183.145 16.014c0 2.826.736 5.584 2.14 8.014L0 32l8.139-2.136a15.933 15.933 0 007.996 2.141h.007c8.828 0 16.011-7.183 16.011-16.011 0-4.281-1.667-8.303-4.692-11.326l-.18-.018zm-11.122 24.64a13.261 13.261 0 01-6.765-1.852l-.485-.288-5.029 1.318 1.342-4.898-.316-.503a13.26 13.26 0 01-2.035-7.053c0-7.338 5.975-13.313 13.313-13.313 3.557 0 6.9 1.388 9.419 3.906a13.216 13.216 0 013.906 9.419c-.004 7.338-5.975 13.313-13.313 13.313l-.037-.049zm7.306-9.97c-.4-.2-2.368-1.169-2.735-1.302-.368-.133-.635-.2-.902.2-.267.4-1.034 1.302-1.268 1.569-.234.267-.468.3-.868.1-.4-.2-1.69-.623-3.218-1.985-1.19-1.061-1.994-2.372-2.228-2.772-.234-.4-.025-.617.175-.817.179-.179.4-.468.6-.702.2-.234.267-.4.4-.668.133-.267.067-.5-.033-.702-.1-.2-.902-2.169-1.235-2.969-.324-.778-.657-.678-.902-.69-.234-.012-.502-.015-.768-.015s-.702.1-1.069.5c-.368.4-1.402 1.369-1.402 3.338s1.435 3.87 1.635 4.137c.2.267 2.826 4.315 6.846 6.051.957.413 1.704.66 2.285.844.96.305 1.834.262 2.525.159.77-.115 2.368-.969 2.702-1.904.334-.935.334-1.736.234-1.904-.1-.168-.367-.267-.768-.468z"/>
-        </svg>
+    <a href="https://wa.me/34964591212?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l1.9-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
     </a>
-
-    <!-- Back to Top Button -->
-    <button id="backToTop" class="back-to-top" title="Volver arriba">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
-            <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
-        </svg>
-    </button>
 
     <script src="js/script.js"></script>
 </body>
